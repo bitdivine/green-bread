@@ -1,0 +1,15 @@
+{
+  "backend/main.mo": "Defines an empty Motoko actor with no methods, serving as a placeholder backend canister.",
+  "feature_evidence.json": "Feature evidence report documenting a completed update to the light-mode global theme to use a bright cyan background, including affected files, components, tests, and confidence.",
+  "frontend-file-summaries.txt": "Prewritten high-level summaries of key frontend files, describing the app UI, styling, Tailwind config, and placeholder hooks.",
+  "frontend/index.css": "Base Tailwind CSS variables and theme tokens defining light and dark mode color palettes, layout defaults, and global body styling.",
+  "frontend/index.html": "HTML entry point that sets up the document head and mounts the React app into the root div.",
+  "frontend/src/App.tsx": "Main React component rendering the static \"green bread\" informational page about Swiss gipfeli, including header, hero image, fillings, coatings, and footer.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and caches an authenticated or anonymous backend actor using React Query and invalidates dependent queries on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides React context and hooks for Internet Identity authentication, managing login state, identity persistence, and AuthClient configuration.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder module indicating no backend queries are required for this static page.",
+  "frontend/src/index.css": "Custom Tailwind base styles defining a bright cyan light-mode background, complementary dark mode palette, typography tweaks, and global element styling.",
+  "frontend/src/main.tsx": "Application bootstrap that creates the React root and wraps the app with React Query and Internet Identity providers.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending fonts, OKLCH-based color tokens, layout, shadows, animations, and plugin integrations for the design system.",
+  "project_state.json": "Machine-readable snapshot of the project scaffold and feature inventory, describing an ICP full-stack dapp with Motoko backend, React/Vite frontend, authentication, UI tooling, and a gipfeli-themed marketing page. Tracks schema/versioning, high-level summary, and a list of implemented features with metadata."
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Global light-mode background updated to bright cyan",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Update the light-mode global background token so the app renders a bright cyan background globally (body and root container) via `bg-background`.",
+      "acceptanceCriteria": [
+        "In light mode, the page background visible behind all sections renders as bright cyan across the full viewport.",
+        "The background change is applied globally (via the shared theme/background token) so pages/components using `bg-background` reflect the new bright cyan value.",
+        "Text and UI elements remain readable after the background change (no low-contrast foreground text on the new background)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update the light-mode `:root` theme CSS variable `--background` from white to a bright cyan OKLCH value so Tailwind’s `bg-background` (as configured by shadcn-ui theme tokens) applies bright cyan globally on `body` and any root containers using `bg-background`. Verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

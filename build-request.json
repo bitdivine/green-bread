@@ -1,0 +1,37 @@
+{
+  "kind": "build_request",
+  "title": "Change app background color to bright cyan",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Update the light-mode global theme so the application page background renders as a bright cyan color across the entire app (document body and root page container), replacing the current white background token.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "change the background colour to bright_cyan"
+        ]
+      },
+      "acceptanceCriteria": [
+        "In light mode, the page background visible behind all sections renders as bright cyan across the full viewport.",
+        "The background change is applied globally (via the shared theme/background token) so pages/components using `bg-background` reflect the new bright cyan value.",
+        "Text and UI elements remain readable after the background change (no low-contrast foreground text on the new background)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/components/ui (shadcn/ui components are read-only).",
+    "Do not modify any paths listed in frontend.immutablePaths."
+  ],
+  "nonGoals": [
+    "No backend changes.",
+    "No new pages, features, or layout redesign beyond the background color update."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

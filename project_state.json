@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 64,
+  "summary": "Green bread: an ICP full-stack dapp scaffold with a simple frontend page describing different gipfeli (Swiss croissant) fillings and coatings, with a bright cyan page background styling.",
+  "existing_features": [
+    {
+      "id": "IF-1",
+      "title": "Motoko backend canister scaffold",
+      "synonyms": [
+        "backend canister",
+        "Motoko service"
+      ],
+      "description": "Base Motoko backend (main.mo) with generated Candid typings and canister configuration for local/deploy environments.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-2",
+      "title": "React/Vite frontend scaffold",
+      "synonyms": [
+        "frontend app",
+        "Vite React"
+      ],
+      "description": "React app wired to ICP backend declarations with Vite build pipeline, Tailwind CSS, and project configuration (tsconfig, vite config).",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-3",
+      "title": "Internet Identity authentication integration",
+      "synonyms": [
+        "II login",
+        "Internet Identity"
+      ],
+      "description": "Client hooks/utilities to authenticate via Internet Identity and create an authenticated actor for calling the backend canister.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-4",
+      "title": "shadcn/ui component library integrated",
+      "synonyms": [
+        "UI kit",
+        "shadcn components"
+      ],
+      "description": "shadcn/ui components added to the frontend codebase (component set under src/components/ui) and supporting config.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-5",
+      "title": "Build/deploy template tooling for ICP project",
+      "synonyms": [
+        "build template",
+        "deploy scripts"
+      ],
+      "description": "Template Dockerfile, deploy script, ICP configuration files, workspace/package management, and image processing scripts (resize/prune) included for repeatable builds.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-6",
+      "title": "Generated frontend marketing/hero assets",
+      "synonyms": [
+        "generated images",
+        "public assets"
+      ],
+      "description": "Generated PNG assets added under frontend/public/assets/generated for hero and icon strips.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-7",
+      "title": "Query/caching hooks for backend calls",
+      "synonyms": [
+        "useQueries",
+        "query utilities",
+        "caching layer"
+      ],
+      "description": "Frontend data-access helpers (e.g., useQueries.ts) to organize backend canister calls with query-key conventions and supporting lint rules (e.g., prevent BigInt in query keys).",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-8",
+      "title": "Client-side storage utility",
+      "synonyms": [
+        "StorageClient",
+        "local storage wrapper"
+      ],
+      "description": "Frontend StorageClient utility to standardize client-side persistence (e.g., namespaced local/session storage access) for app/auth-related state.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-9",
+      "title": "Gipfeli fillings & coatings description page",
+      "synonyms": [
+        "fillings and coatings page",
+        "marketing content page",
+        "gipfeli descriptions"
+      ],
+      "description": "Frontend page content implemented to describe different gipfeli (Swiss croissant) fillings and coatings, wired into the React app entry (App/main) and styling.",
+      "reqIds": [
+        "AR-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "IF-13",
+      "title": "Bright magenta page background styling",
+      "synonyms": [
+        "bright magenta background",
+        "magenta background",
+        "page background color bright_magenta"
+      ],
+      "description": "Frontend global/page styling updated so the page background color is set to bright_magenta.",
+      "reqIds": [
+        "AR-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-light-mode-global-theme-so-the-application-page-background-renders-as-a-bright-cyan-color-across-the-entire-app-document-body-and-root-page-container-replacing-the-current-white-background-token",
+      "title": "Update the light-mode global theme so the application page background renders as a bright cyan color across the entire app (document body and root page container), replacing the current white background token.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [],
+  "architecturalNotes": [
+    "Project uses a two-canister architecture: Motoko backend canister plus separate frontend canister configuration.",
+    "Frontend is a React + Vite + TypeScript app using Tailwind CSS and shadcn/ui components.",
+    "Authentication is handled via Internet Identity; frontend creates an authenticated actor to call the backend.",
+    "Repo includes a reusable build-template with Docker/deploy scripts and workspace-level package management.",
+    "Image pipeline utilities exist to resize/prune unused images for frontend assets.",
+    "Frontend includes a small data-access layer with query-key conventions and supporting ESLint rules (e.g., to avoid BigInt in query keys).",
+    "Repo includes custom ESLint rules enforcing Internet Identity provider usage patterns in the frontend.",
+    "Page background color has been changed to bright_cyan (superseding prior bright_magenta styling)."
+  ],
+  "knownIssues": [],
+  "isFixRequest": false,
+  "generatedImages": [
+    {
+      "filename": "frontend/public/assets/generated/gipfeli-hero.dim_1600x900.png",
+      "description": "Generated hero image asset",
+      "targetWidth": 1600,
+      "targetHeight": 900
+    },
+    {
+      "filename": "frontend/public/assets/generated/gipfeli-coatings-icons.dim_1024x256.png",
+      "description": "Generated coatings icon strip",
+      "targetWidth": 1024,
+      "targetHeight": 256
+    },
+    {
+      "filename": "frontend/public/assets/generated/gipfeli-fillings-icons.dim_1024x256.png",
+      "description": "Generated fillings icon strip",
+      "targetWidth": 1024,
+      "targetHeight": 256
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "green bread",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0,
+  "requiresBackendChanges": false,
+  "requiresFrontendChanges": true
+}

@@ -1,0 +1,6 @@
+{
+  "frontend/src/App.tsx": "Main single-page application component displaying the \"green bread\" gipfeli information page with hero image, fillings section (6 items), coatings section (6 items), and footer with caffeine.ai attribution.",
+  "frontend/src/index.css": "Custom CSS with OKLCH color palette featuring a bright cyan background (lightness 0.85, chroma 0.15, hue 195°) in light mode with dark foreground text for readability, maintaining the warm bakery-themed accents and dark mode configuration.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom bakery color tokens, enhanced shadows, and typography settings to support the warm, non-blue/purple design system.",
+  "frontend/src/hooks/useQueries.ts": "Minimal placeholder file for React Query hooks (no backend data fetching needed for this static informational page)."
+}
